@@ -16,13 +16,15 @@
 *   @response  error or code 200 OK
 *   structure du fichier JSON :
 {
- server : [
- {
-_id : number,
-ip : string,
-hostname : string,
-coeurs  : number,
-frequence : number;
-}, ...],
-token : string
-}
+
+ server : [ { _id : number, ip : string, hostname : string, coeurs  : number, frequence : number },...],token : string}.
+
+### Consultation Unique
+*  @route    'GET /servers/server/:id' 
+*  @params    {id} which contain the id of server.
+*  @response  code error or code 200 with the server un json format.
+
+### Consultation global
+* @route    'GET /servers' .
+* @response  An array with URI of all Server and type of response.
+	 
