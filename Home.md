@@ -1,0 +1,28 @@
+# inventaire
+
+## Structure de données.
+### Serveur
+* **_id**   : contient l'identifiant unique du serveur, fixé par l'application qui consomme l'API **[required | unique]**.
+* **ip**        : contient l'adresse ip du serveur **[required]**.
+* **hostname**  : contient l'host du serveur **[required]**.
+* **coeurs**    : contient le nombre de coeurs du serveur.
+* **frequence** : contient la fréquence du seveur.
+
+## Methodes
+### Ajout / Modification
+
+*   @route    'POST /servers' 
+*   @body      JSON file which contain different server to save or update.
+*   @response  error or code 200 OK
+*   structure du fichier JSON :
+{
+ server : [
+ {
+_id : number,
+ip : string,
+hostname : string,
+coeurs  : number,
+frequence : number;
+}, ...],
+token : string
+}
