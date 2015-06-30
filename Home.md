@@ -1,4 +1,6 @@
 # inventaire
+Il s'agit d'une API qui expose des services liés à une liste de serveurs stockés dans un Base de données MongoDB.
+Plusieur méthodes sont présentent tel que le l'ajout et la modification de serveurs, ou encore la consultation unique ou globale des serveurs.
 
 ## Structure de données.
 ### Serveur
